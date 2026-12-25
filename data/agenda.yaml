@@ -1516,6 +1516,15 @@ events:
     lat: 48.8604
     lon: 2.358
     update: "2026-04-02"
+  - date: "2027-01-14T18:45:00"
+    title: "Conférence de l'Ambassadeur Philippe Étienne"
+    type: conférence
+    description: "Invitation des Cincinnati : les midterms et leurs effets sur la politique américaine et la relation franco-américaine. Dédicace de « Le sherpa » et verre amical. Tenue : veste et cravate."
+    location: "Jockey Club, 2 rue Rabelais, 75008 Paris"
+    link: "https://www.cincinnatidefrance.fr/agenda/conference-de-monsieur-philippe-etienne-ambassadeur-de-france-65?langue=fr"
+    lat: 48.8707
+    lon: 2.3127
+    update: "2026-12-25"
   - date: "2027-02-05T16:30:00"
     title: "Assemblée générale de SAR France"
     type: assemblée
