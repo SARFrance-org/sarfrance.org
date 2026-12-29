@@ -40,3 +40,4 @@ config/preprod/**
 .agents/**
 scripts/__pycache__/**
 event/*
+emails/*
