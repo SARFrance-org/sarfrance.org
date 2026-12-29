@@ -41,7 +41,7 @@ defaults:
     shell: bash
 
 env:
-  HUGO_VERSION: 0.172.4
+  HUGO_VERSION: 0.173.2
   PYTHON_VERSION: '3.13'
 
 
