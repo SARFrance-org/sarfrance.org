@@ -8,7 +8,7 @@ aliases:
   - "/2016-2/"
   - "/2017-2/"
 description: "Conférences, cérémonies, voyages d'étude, publications et recherche historique"
-lastUpdate: 2026-03-01
+lastUpdate: 2026-12-29
 ---
 
 SAR France organise tout au long de l'année des activités visant à perpétuer la mémoire de la Guerre d'Amérique et à renforcer les liens franco-américains. Conférences, cérémonies commémoratives, voyages d'étude, publications et recherche historique rythment la vie de la Société et de ses membres.
@@ -26,7 +26,7 @@ Les membres de la Société sont invités à participer aux cérémonies à la m
 La Société encourage activement la recherche historique sur la Guerre d'Amérique et les relations franco-américaines de cette époque. Cette mission se décline en plusieurs axes :
 
 - Recueil et exploitation d'archives familiales méconnues
-- Constitution d'un [dictionnaire des ancêtres](/activites/dictionnaire-des-ancetres/) des ancêtres des membres de SAR France, riche de 150 notices consultables sur demande
+- Constitution d'un [dictionnaire des ancêtres](/activites/dictionnaire-des-ancetres/) des ancêtres des membres de SAR France, riche de 160 notices consultables sur demande
 - Attribution du [prix « Jacques de Trentinian »](/activites/prix-trentinian/), récompensant un travail de recherche universitaire portant sur la Guerre d'Indépendance américaine
 
 ## Publications

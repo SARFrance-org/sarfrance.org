@@ -11,7 +11,7 @@
 #   particle    Particule nobiliaire (de, du, d', des…)
 #   role        (obligatoire) Fonction ou grade pendant la guerre d'Indépendance
 #   tags        (obligatoire) Liste de clés définies dans data/metadata/notices.yaml
-revision: '2026-06-12'
+revision: '2026-12-29'
 notices:
 - lastname: ABOVILLE
   firstname: François Marie
@@ -182,7 +182,7 @@ notices:
 - lastname: BUYSSON des AIX
   firstname: Charles François
   particle: du
-  role: Aide de camp de Kalb - Brigadier general US
+  role: Aide de camp de de Kalb, Brigadier Général US
   tags:
   - aide-de-camp
 - lastname: CAFFIN
@@ -197,7 +197,7 @@ notices:
   role: Armateur du Coureur
   tags:
   - armateur-corsaire
-- lastname: CARNE de CARNAVALET
+- lastname: CARNÉ de CARNAVALET
   firstname: Louis François Marie
   particle: de
   role: Officier de Marine
@@ -314,12 +314,14 @@ notices:
   tags:
   - officier-terre
   - corps-expeditionnaire
-- lastname: GRASSE TILLY
-  firstname: François Joseph Paul
-  particle: de
-  role: Lieutenant-général des armées navales, héros de la Chesapeake
+- lastname: DAYTON
+  firstname: Michael
+  particle: ''
+  role: Capitaine milice du Connecticut
   tags:
-  - officier-marine
+  - officier-terre
+  - volontaire
+  - americain
 - lastname: DENTZEL
   firstname: Georges Frédéric
   particle: ''
@@ -377,7 +379,7 @@ notices:
 - lastname: DUBOYS de LA BERNARDE
   firstname: Jean Hélie
   particle: ''
-  role: Aide Maréchal des Logis au camp de Vaissieux
+  role: Aide Maréchal des Logis au camp de Vaussieux
   tags:
   - aide-de-camp
 - lastname: DUGAY
@@ -648,7 +650,7 @@ notices:
 - lastname: LOPPIN de MONMORT
   firstname: Claude Bernard
   particle: ''
-  role: Aide de camp de Miromesnil
+  role: Capitaine, aide de camp de Vioménil
   tags:
   - aide-de-camp
 - lastname: LUSTRAC
@@ -741,6 +743,12 @@ notices:
   tags:
   - officier-terre
   - americain
+- lastname: OBET
+  firstname: Yves Louis
+  particle: ''
+  role: Officier de Marine
+  tags:
+  - officier-marine
 - lastname: ORILLARD de VILLEMANZY
   firstname: Jacques Pierre
   particle: ''
@@ -803,6 +811,12 @@ notices:
   role: Officier au Régiment d'Auvergne
   tags:
   - officier-terre
+- lastname: PLAN de SIEYÈS
+  firstname: François Frédéric
+  particle: de
+  role: Officier de Marine
+  tags:
+  - officier-marine
 - lastname: PRÉVOST de SANSAC de TRAVERSAY
   firstname: Auguste
   particle: ''
@@ -915,10 +929,16 @@ notices:
   role: Capitaine en second de navires corsaires
   tags:
   - armateur-corsaire
-- lastname: SEGUINS de VAISSIEUX
+- lastname: SÉGUINS de VAISSIEUX
   firstname: Alexandre
   particle: de
   role: Colonel commandant le régiment de la Martinique
+  tags:
+  - officier-terre
+- lastname: SIBERT de CORNILLON
+  firstname: Charles Joseph
+  particle: de
+  role: Capitaine aux chasseurs de Saint-Domingue
   tags:
   - officier-terre
 - lastname: SOCHET des TOUCHES
@@ -997,12 +1017,6 @@ notices:
   tags:
   - officier-terre
   - americain
-- lastname: TASTES de LILANCOUR
-  firstname: Jean-Baptiste
-  particle: de
-  role: Officier ayant servi durant la Guerre d'Indépendance
-  tags:
-  - officier-terre
 - lastname: TRENTINIAN
   firstname: Jean Jacques
   particle: de

@@ -1,12 +1,12 @@
 ---
 title: "Ancestors' Dictionary"
-description: "150 biographical entries on ancestors of SAR France members"
+description: "160 biographical entries on ancestors of SAR France members"
 layout: "notices"
 ---
 
 ## Ancestors' Dictionary of SAR France
 
-SAR France holds a collection of 150 biographical entries concerning the ancestors of its members. This dictionary is regularly expanded, and the entries can be consulted by researchers and interested SAR France members upon simple request to our [secretariat](/en/contact/#secretariat).
+SAR France holds a collection of 160 biographical entries concerning the ancestors of its members. This dictionary is regularly expanded, and the entries can be consulted by researchers and interested SAR France members upon simple request to our [secretariat](/en/contact/#secretariat).
 
 The ancestors listed in this dictionary are presented below.
 

@@ -1,7 +1,7 @@
 ---
 title: "Activities"
 description: "Conferences, ceremonies, study trips, publications and historical research"
-lastUpdate: 2026-03-01
+lastUpdate: 2026-12-29
 ---
 
 SAR France organizes activities throughout the year to perpetuate the memory of the American War of Independence and strengthen Franco-American ties. Conferences, commemorative ceremonies, study trips, publications, and historical research punctuate the life of the Society and its members.
@@ -19,7 +19,7 @@ Members are invited to attend ceremonies in memory of French and American combat
 The Society actively encourages historical research on the American War of Independence and Franco-American relations of that era. This mission takes several forms:
 
 - Collection and analysis of little-known family archives
-- Compilation of a [ancestors' dictionary](/en/activites/dictionnaire-des-ancetres/) of SAR France members' ancestors, comprising 150 entries available upon request
+- Compilation of a [ancestors' dictionary](/en/activites/dictionnaire-des-ancetres/) of SAR France members' ancestors, comprising 160 entries available upon request
 - Award of the ["Jacques de Trentinian" Prize](/en/activites/prix-trentinian/), recognizing academic research on the American War of Independence
 
 ## Publications
