@@ -1,8 +1,22 @@
 # Fields use schema.org/Book naming convention.
 # See https://schema.org/Book for reference.
 
-revision: '2026-12-18'
+revision: '2026-12-29'
 books:
+- author: AGAY Frédéric d'
+  name: Off. des Vaisseaux et Galères ( Prov) 1637-1831 T1
+  publisher: Honoré Champion
+  datePublished: ''
+  inLanguage: fr
+  numberOfPages: 695
+  bookFormat: Cartonné
+  genre:
+  - histoire-generale
+  isbn: ''
+  gallica: ''
+  source: Acquisition
+  status: valid
+  description: ''
 - author: AGAY Frédéric d'
   name: Off. des Vaisseaux et Galères ( Prov) 1637-1831 T2
   publisher: Honoré Champion
@@ -1055,6 +1069,20 @@ books:
   status: valid
   description: ''
 - author: CHATENET Madeleine du
+  name: Traversay, un marin français ministre de la marine des tsars
+  publisher: Tallandier
+  datePublished: '1996'
+  inLanguage: fr
+  numberOfPages: 476
+  bookFormat: Broché
+  genre:
+  - biographie
+  isbn: ''
+  gallica: ''
+  source: Don Vergennes
+  status: valid
+  description: ''
+- author: CHATENET Madeleine du
   name: Jean-Baptiste Prévost de Sansac de Traversay
   publisher: notice. M du C.
   datePublished: ''
@@ -1234,6 +1262,20 @@ books:
   isbn: '9780807807453'
   gallica: ''
   source: Don Ph. Henrat
+  status: valid
+  description: ''
+- author: Collectif SAR France
+  name: Centenaire de SAR France 1926-2026
+  publisher: SAR SDG
+  datePublished: '2026'
+  inLanguage: fr-en
+  numberOfPages: 118
+  bookFormat: Broché
+  genre:
+  - histoire-generale
+  isbn: ''
+  gallica: ''
+  source: ''
   status: valid
   description: ''
 - author: Collectif
@@ -2903,6 +2945,20 @@ books:
   source: Don Vergennes
   status: valid
   description: ''
+- author: Collectif auteurs charentais
+  name: Charentais au Nouveau Monde (1777-1783)
+  publisher: Ed. Bouin
+  datePublished: '2023'
+  inLanguage: fr
+  numberOfPages: 128
+  bookFormat: Broché
+  genre:
+  - gia
+  isbn: ''
+  gallica: ''
+  source: Don éditeur
+  status: valid
+  description: ''
 - author: Collectif (et BAUDEZ Basile)
   name: Les Hôtels de la Guerre et des Affaires Etrangères
   publisher: Versailles
@@ -3281,6 +3337,20 @@ books:
   source: Don Rideau
   status: valid
   description: ''
+- author: DUCOUDRAY HOLSTEIN
+  name: Memoirs of Gilbert M. Lafayette
+  publisher: John Greves
+  datePublished: '1835'
+  inLanguage: en
+  numberOfPages: 300
+  bookFormat: Restauré
+  genre:
+  - biographie
+  isbn: ''
+  gallica: ''
+  source: Don Ch. N. Willoughby
+  status: valid
+  description: ''
 - author: DURIEUX J oseph
   name: Combattants Limousins dans la GIA
   publisher: Brive
@@ -3576,6 +3646,20 @@ books:
   source: Don J.-M. Robine
   status: valid
   description: ''
+- author: GARCIA Javier
+  name: Le chirurgien de l’Hermione
+  publisher: La Geste
+  datePublished: '2026'
+  inLanguage: fr
+  numberOfPages: 203
+  bookFormat: Broché
+  genre:
+  - biographie
+  isbn: '9791035331405'
+  gallica: ''
+  source: Don auteur
+  status: valid
+  description: ''
 - author: GARDINER Robert
   name: Navies and the American Revolution 1755-1783
   publisher: Naval Institut Press
@@ -3656,6 +3740,20 @@ books:
   genre:
   - marine
   isbn: ''
+  gallica: ''
+  source: ''
+  status: valid
+  description: ''
+- author: GIL et PATURAUD
+  name: Amériques
+  publisher: Daniel Maghen
+  datePublished: '2026'
+  inLanguage: fr
+  numberOfPages: 95
+  bookFormat: BD
+  genre:
+  - gia
+  isbn: '9782356742575'
   gallica: ''
   source: ''
   status: valid
@@ -4148,6 +4246,20 @@ books:
   isbn: '9791037608741'
   gallica: 'https://gallica.bnf.fr/ark:/12148/bpt6k3402298k'
   source: Don Bély
+  status: valid
+  description: ''
+- author: KYTSPOTTER Vincent de
+  name: Yorktown, octobre 1781
+  publisher: Perrin
+  datePublished: '2026'
+  inLanguage: fr
+  numberOfPages: 396
+  bookFormat: Broché
+  genre:
+  - gia
+  isbn: '9782262105976'
+  gallica: ''
+  source: Dédicace auteur
   status: valid
   description: ''
 - author: LA JONQUIÈRE Christian de
@@ -5729,13 +5841,13 @@ books:
   publisher: L'Harmattan
   datePublished: '2026'
   inLanguage: fr
-  numberOfPages: ''
+  numberOfPages: 354
   bookFormat: Broché
   genre:
-  - biographie
+  - gia
   isbn: ''
   gallica: ''
-  source: ''
+  source: Don auteur
   status: valid
   description: 'Ouvrage de Didier Thibaut de Ménonville, membre de SAR France. https://www.editions-harmattan.fr/catalogue/livre/rochambeau-et-la-revolution-americaine/82606'
 - author: TREESE Lorett
@@ -5990,6 +6102,20 @@ books:
   source: ''
   status: valid
   description: ''
+- author: VAN RUYMBEKE Bertrand
+  name: 1776, l’année américaine
+  publisher: Tallandier / Ministère des Armées
+  datePublished: '2026'
+  inLanguage: fr
+  numberOfPages: 624
+  bookFormat: Broché
+  genre:
+  - gia
+  isbn: '9791021049499'
+  gallica: ''
+  source: ''
+  status: valid
+  description: ''
 - author: VEDRINE Hubert
   name: Le temps des Chimères
   publisher: Fayard
@@ -6158,6 +6284,20 @@ books:
   source: Don M. Boyer
   status: valid
   description: ''
+- author: VILLIERS P., NICOLAS B., ICKOWICZ P.
+  name: Le Beaumont et le Dromadaire
+  publisher: Ancre
+  datePublished: '2026'
+  inLanguage: fr
+  numberOfPages: 201
+  bookFormat: Cartonné
+  genre:
+  - marine
+  isbn: ''
+  gallica: ''
+  source: Dédicace auteur
+  status: valid
+  description: ''
 - author: VULPIAN Bruno de
   name: Mots d'amour. L'amour des mots (les)
   publisher: Arcam
@@ -6257,7 +6397,7 @@ books:
   status: valid
   description: ''
 - author: X Ambassade de France Washington
-  name: 'Foch et Pershing, Two mens, one cause, three centuries'
+  name: 'Foch et Pershing, Two men, one cause, three centuries'
   publisher: Amb France
   datePublished: '2025'
   inLanguage: fr-en
