@@ -4,7 +4,7 @@
 # juste au-dessus d'une cible la documentent dans l'aide ; une ligne « ##@ »
 # y ouvre une nouvelle section.
 
-HUGO_VERSION_CI := 0.172.4
+HUGO_VERSION_CI := 0.173.2
 
 # Répertoire jetable pour les builds de vérification (hors public/)
 CHECK_DIR := /tmp/sarfrance-build-check
