@@ -101,7 +101,7 @@ main:
     weight: 1
   - identifier: "agenda"
     name: "Agenda"
-    url: "/activites/agenda-2026/"
+    url: "/activites/agenda-2027/"
     params:
       dynamic_year: true
     parent: "activites"
